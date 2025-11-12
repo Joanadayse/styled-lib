@@ -21,7 +21,7 @@ const options = [
 // 🔹 Default
 export const Default: Story = {
   render: () => {
-    const [value, setValue] = useState("");
+    const [value, setValue] = useState<string | number | null>(null);
     return <CustomSelect options={options} value={value} onChange={setValue} />;
   },
 };
@@ -29,7 +29,7 @@ export const Default: Story = {
 // 🔹 Selected
 export const Selected: Story = {
   render: () => {
-    const [value, setValue] = useState("2");
+    const [value, setValue] = useState<string | number | null>("2");
     return <CustomSelect options={options} value={value} onChange={setValue} />;
   },
 };
@@ -37,7 +37,7 @@ export const Selected: Story = {
 // 🔹 Disabled
 export const Disabled: Story = {
   render: () => {
-    const [value, setValue] = useState("");
+    const [value, setValue] = useState<string | number | null>(null);
     return <CustomSelect options={options} value={value} onChange={setValue} disabled />;
   },
 };
@@ -45,9 +45,9 @@ export const Disabled: Story = {
 // 🔹 All States
 export const AllStates: Story = {
   render: () => {
-    const [defaultValue, setDefaultValue] = useState("");
-    const [selectedValue, setSelectedValue] = useState("2");
-    const [disabledValue, setDisabledValue] = useState("");
+    const [defaultValue, setDefaultValue] = useState<string | number | null>(null);
+    const [selectedValue, setSelectedValue] = useState<string | number | null>("2");
+    const [disabledValue, setDisabledValue] = useState<string | number | null>(null);
 
     return (
       <div className="flex flex-col gap-6">
