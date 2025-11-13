@@ -1,6 +1,3 @@
-
-
-// Basta importar todos os ícones com o sufixo ?react
 import Search from './icons/Icon-search.svg?react';
 import ArrowLeft from './icons/Icon-ArrowLeft.svg?react';
 import CheckCircle from './icons/Icon-check-circle.svg?react';
@@ -42,9 +39,10 @@ import CheckAlert from './icons/check-alert.svg?react';
 import TrashAlert from './icons/trash-alert.svg?react';
 import ErrorAlert from './icons/error-alert.svg?react';
 import AwardIcon from './icons/Icon-award.svg?react';
+import Remove from './icons/icon-remove-reserva.svg?react';
 import type { FC, SVGProps } from 'react';
 
-// ✅ Exporta todos os ícones
+
 export {
   Search,
   ArrowLeft,
@@ -87,6 +85,7 @@ export {
   TrashAlert,
   ErrorAlert,
   AwardIcon,
+  Remove
 };
 
 // ✅ Tipo genérico para quem quiser usar via prop tipada

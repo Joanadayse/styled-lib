@@ -55,13 +55,19 @@ export const CustomSelect = ({
 
   const ringClasses = !disabled && isOpen ? "ring-2 ring-[#C20FB5]" : "";
 
+  const borderClasses =
+  !disabled && value === null ? "border border-[#CAD5E2]" : "";
+
+  const hoverClasses =
+  !disabled ? "hover:border hover:border-[#C20FB5] hover:bg-[#FAFBFF]" : "";
+
   return (
     <div className="relative" ref={selectRef}>
       {/* Select principal */}
-      <div
-        onClick={() => !disabled && setIsOpen(!isOpen)}
-        className={`${baseClasses} ${colorClasses} ${ringClasses}`}
-      >
+<div
+  onClick={() => !disabled && setIsOpen(!isOpen)}
+  className={`${baseClasses} ${colorClasses} ${ringClasses} ${borderClasses} ${hoverClasses}`}
+>
         <span className="font-inter text-[16px] leading-[140%]">
           {selectedLabel ?? placeholder}
         </span>
