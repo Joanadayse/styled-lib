@@ -40,6 +40,9 @@ import TrashAlert from './icons/trash-alert.svg?react';
 import ErrorAlert from './icons/error-alert.svg?react';
 import AwardIcon from './icons/Icon-award.svg?react';
 import Remove from './icons/icon-remove-reserva.svg?react';
+import Config from './icons/config.svg?react';
+import Edit from './icons/edit.svg?react';
+import WebCam from './icons/webcam.svg?react';
 import type { FC, SVGProps } from 'react';
 
 
@@ -85,8 +88,11 @@ export {
   TrashAlert,
   ErrorAlert,
   AwardIcon,
-  Remove
+  Remove,
+  Config,
+  Edit,
+  WebCam
 };
 
-// ✅ Tipo genérico para quem quiser usar via prop tipada
+
 export type IconType = FC<SVGProps<SVGSVGElement>>;
