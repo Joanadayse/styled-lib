@@ -1,98 +1,99 @@
-import Search from './icons/Icon-search.svg?react';
-import ArrowLeft from './icons/Icon-ArrowLeft.svg?react';
-import CheckCircle from './icons/Icon-check-circle.svg?react';
-import ChevronDown from './icons/Icon-chevron-down.svg?react';
-import ChevronLeft from './icons/Icon-chevron-left.svg?react';
-import ChevronRight from './icons/Icon-chevron-right.svg?react';
-import ChevronUp from './icons/Icon-chevron-up.svg?react';
-import Download from './icons/Icon-download.svg?react';
-import Graphic from './icons/Icon-graphic.svg?react';
-import History from './icons/Icon-history.svg?react';
-import List from './icons/Icon-list.svg?react';
-import Logout from './icons/Icon-log-out.svg?react';
-import Plus from './icons/Icon-plus.svg?react';
-import UserStar from './icons/Icon-user-star.svg?react';
-import Monitor from './icons/monitor.svg?react';
-import MoreVertical from './icons/more-vertical.svg?react';
-import Projetor from './icons/projetor.svg?react';
-import Tomada from './icons/tomada.svg?react';
-import Trash from './icons/trash.svg?react';
-import Wifi from './icons/wifi.svg?react';
-import IconX from './icons/x.svg?react';
-import CalendarIcon from './icons/Icon-calendar.svg?react';
-import Codepen from './icons/codepen.svg?react';
-import Eye from './icons/eye.svg?react';
-import FileText from './icons/file-text.svg?react';
-import Filter from './icons/filter.svg?react';
-import ImportProduct from './icons/icon-import-product.svg?react';
-import Message from './icons/icon-message.svg?react';
-import NewProduct from './icons/icon-new-product.svg?react';
-import Rate from './icons/icon-rate.svg?react';
-import Alert from './icons/Icon-alert-circle.svg?react';
-import Maximize from './icons/maximize-2.svg?react';
-import Shopping from './icons/shopping-cart.svg?react';
-import TrendingUp from './icons/trending-up.svg?react';
-import Truck from './icons/truck.svg?react';
-import AlertDown from './icons/file-down-alert.svg?react';
-import ReviewAlert from './icons/file-review-alert.svg?react';
-import CheckAlert from './icons/check-alert.svg?react';
-import TrashAlert from './icons/trash-alert.svg?react';
-import ErrorAlert from './icons/error-alert.svg?react';
-import AwardIcon from './icons/Icon-award.svg?react';
-import Remove from './icons/icon-remove-reserva.svg?react';
-import Config from './icons/config.svg?react';
-import Edit from './icons/edit.svg?react';
-import WebCam from './icons/webcam.svg?react';
+import SearchSvg from './icons/Icon-search.svg?react';
+import ArrowLeftSvg from './icons/Icon-ArrowLeft.svg?react';
+import CheckCircleSvg from './icons/Icon-check-circle.svg?react';
+import ChevronDownSvg from './icons/Icon-chevron-down.svg?react';
+import ChevronLeftSvg from './icons/Icon-chevron-left.svg?react';
+import ChevronRightSvg from './icons/Icon-chevron-right.svg?react';
+import ChevronUpSvg from './icons/Icon-chevron-up.svg?react';
+import DownloadSvg from './icons/Icon-download.svg?react';
+import GraphicSvg from './icons/Icon-graphic.svg?react';
+import HistorySvg from './icons/Icon-history.svg?react';
+import ListSvg from './icons/Icon-list.svg?react';
+import LogoutSvg from './icons/Icon-log-out.svg?react';
+import PlusSvg from './icons/Icon-plus.svg?react';
+import UserStarSvg from './icons/Icon-user-star.svg?react';
+import MonitorSvg from './icons/monitor.svg?react';
+import MoreVerticalSvg from './icons/more-vertical.svg?react';
+import ProjetorSvg from './icons/projetor.svg?react';
+import TomadaSvg from './icons/tomada.svg?react';
+import TrashSvg from './icons/trash.svg?react';
+import WifiSvg from './icons/wifi.svg?react';
+import IconXSvg from './icons/x.svg?react';
+import CalendarIconSvg from './icons/Icon-calendar.svg?react';
+import CodepenSvg from './icons/codepen.svg?react';
+import EyeSvg from './icons/eye.svg?react';
+import FileTextSvg from './icons/file-text.svg?react';
+import FilterSvg from './icons/filter.svg?react';
+import ImportProductSvg from './icons/icon-import-product.svg?react';
+import MessageSvg from './icons/icon-message.svg?react';
+import NewProductSvg from './icons/icon-new-product.svg?react';
+import RateSvg from './icons/icon-rate.svg?react';
+import AlertSvg from './icons/Icon-alert-circle.svg?react';
+import MaximizeSvg from './icons/maximize-2.svg?react';
+import ShoppingSvg from './icons/shopping-cart.svg?react';
+import TrendingUpSvg from './icons/trending-up.svg?react';
+import TruckSvg from './icons/truck.svg?react';
+import AlertDownSvg from './icons/file-down-alert.svg?react';
+import ReviewAlertSvg from './icons/file-review-alert.svg?react';
+import CheckAlertSvg from './icons/check-alert.svg?react';
+import TrashAlertSvg from './icons/trash-alert.svg?react';
+import ErrorAlertSvg from './icons/error-alert.svg?react';
+import AwardIconSvg from './icons/Icon-award.svg?react';
+import RemoveSvg from './icons/icon-remove-reserva.svg?react';
+import ConfigSvg from './icons/config.svg?react';
+import EditSvg from './icons/edit.svg?react';
+import WebCamSvg from './icons/webcam.svg?react';
+import HomeSvg from './icons/home.svg?react';
+import ChartPanelSvg from './icons/chart-panel.svg?react';
+import EditUnderlineSvg from './icons/edit-underline.svg?react';
 import type { FC, SVGProps } from 'react';
-
-
-export {
-  Search,
-  ArrowLeft,
-  CheckCircle,
-  ChevronDown,
-  ChevronLeft,
-  ChevronRight,
-  ChevronUp,
-  Download,
-  Graphic,
-  History,
-  List,
-  Logout,
-  Plus,
-  UserStar,
-  Monitor,
-  MoreVertical,
-  Projetor,
-  Tomada,
-  Trash,
-  Wifi,
-  IconX,
-  CalendarIcon,
-  Codepen,
-  Eye,
-  FileText,
-  Filter,
-  ImportProduct,
-  Message,
-  NewProduct,
-  Rate,
-  Alert,
-  Maximize,
-  Shopping,
-  TrendingUp,
-  Truck,
-  AlertDown,
-  ReviewAlert,
-  CheckAlert,
-  TrashAlert,
-  ErrorAlert,
-  AwardIcon,
-  Remove,
-  Config,
-  Edit,
-  WebCam
-};
-
-
 export type IconType = FC<SVGProps<SVGSVGElement>>;
+
+export const Search: IconType = SearchSvg;
+export const ArrowLeft: IconType = ArrowLeftSvg;
+export const CheckCircle: IconType = CheckCircleSvg;
+export const ChevronDown: IconType = ChevronDownSvg;
+export const ChevronLeft: IconType = ChevronLeftSvg;
+export const ChevronRight: IconType = ChevronRightSvg;
+export const ChevronUp: IconType = ChevronUpSvg;
+export const Download: IconType = DownloadSvg;
+export const Graphic: IconType = GraphicSvg;
+export const History: IconType = HistorySvg;
+export const List: IconType = ListSvg;
+export const Logout: IconType = LogoutSvg;
+export const Plus: IconType = PlusSvg;
+export const UserStar: IconType = UserStarSvg;
+export const Monitor: IconType = MonitorSvg;
+export const MoreVertical: IconType = MoreVerticalSvg;
+export const Projetor: IconType = ProjetorSvg;
+export const Tomada: IconType = TomadaSvg;
+export const Trash: IconType = TrashSvg;
+export const Wifi: IconType = WifiSvg;
+export const IconX: IconType = IconXSvg;
+export const CalendarIcon: IconType = CalendarIconSvg;
+export const Codepen: IconType = CodepenSvg;
+export const Eye: IconType = EyeSvg;
+export const FileText: IconType = FileTextSvg;
+export const Filter: IconType = FilterSvg;
+export const ImportProduct: IconType = ImportProductSvg;
+export const Message: IconType = MessageSvg;
+export const NewProduct: IconType = NewProductSvg;
+export const Rate: IconType = RateSvg;
+export const Alert: IconType = AlertSvg;
+export const Maximize: IconType = MaximizeSvg;
+export const Shopping: IconType = ShoppingSvg;
+export const TrendingUp: IconType = TrendingUpSvg;
+export const Truck: IconType = TruckSvg;
+export const AlertDown: IconType = AlertDownSvg;
+export const ReviewAlert: IconType = ReviewAlertSvg;
+export const CheckAlert: IconType = CheckAlertSvg;
+export const TrashAlert: IconType = TrashAlertSvg;
+export const ErrorAlert: IconType = ErrorAlertSvg;
+export const AwardIcon: IconType = AwardIconSvg;
+export const Remove: IconType = RemoveSvg;
+export const Config: IconType = ConfigSvg;
+export const Edit: IconType = EditSvg;
+export const WebCam: IconType = WebCamSvg;
+export const Home: IconType = HomeSvg;
+export const ChartPanel: IconType = ChartPanelSvg;
+export const EditUnderline: IconType = EditUnderlineSvg;

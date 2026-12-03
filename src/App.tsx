@@ -1,7 +1,6 @@
 
-import { FiAlertCircle } from 'react-icons/fi';
 import './App.css'
-import {  AlertModal, Button, CustomSelect, List} from './components';
+import { CustomSelect } from './components';
 import { useState } from 'react';
 
 

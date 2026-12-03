@@ -1,5 +1,5 @@
-import type { Meta, StoryObj } from "@storybook/react";
-import { useState } from "react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
+import { useState, type ComponentProps } from "react";
 import { AlertModal } from ".";
 import {  TrashAlert, CheckAlert } from "../Icon";
 
@@ -19,7 +19,7 @@ export default meta;
 type Story = StoryObj<typeof AlertModal>;
 
 /* ------------------------- 🔹 Função base para render ------------------------- */
-const Template = (args: any) => {
+const Template = (args: ComponentProps<typeof AlertModal>) => {
   const [open, setOpen] = useState(true);
 
   if (!open) return <button onClick={() => setOpen(true)}>Abrir Modal</button>;

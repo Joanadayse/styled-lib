@@ -21,9 +21,7 @@ const config: StorybookConfig = {
       ...(config.plugins || []),
       svgr(),
     ];
-    // opcional: garantir que assetsInlineLimit exista
-    config.build = config.build || {};
-    (config.build as any).assetsInlineLimit = 0;
+    config.build = { ...config.build, assetsInlineLimit: 0 };
     return config;
   },
 };

@@ -1,26 +1,35 @@
 {
   "name": "@joana23a/styled-lib",
-  "version": "1.0.26",
+  "version": "1.1.0",
   "type": "module",
-  "main": "./dist/styled-kit.umd.js",
+  "main": "./dist/styled-kit.cjs",
   "module": "./dist/styled-kit.es.js",
   "types": "./dist/index.d.ts",
   "license": "MIT",
   "author": "Joana Dayse",
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md"
   ],
   "exports": {
     ".": {
-      "import": "./dist/styled-kit.es.js",
-      "require": "./dist/styled-kit.umd.js",
-      "types": "./dist/index.d.ts"
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/styled-kit.es.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/styled-kit.cjs"
+      }
     }
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc --noEmit -p tsconfig.build.json && vite build",
+    "prepack": "npm run build",
+    "test": "vitest run",
+    "test:package": "node tests/package/verify-package.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",

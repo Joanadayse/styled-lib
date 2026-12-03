@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import svgr from 'vite-plugin-svgr';
 import dts from 'vite-plugin-dts';
+import { copyFile } from 'node:fs/promises';
 import path from 'path';
 
 export default defineConfig({
@@ -20,29 +21,30 @@ export default defineConfig({
         },
       },
     }),
-    dts({
-      insertTypesEntry: true,
-      tsconfigPath: './tsconfig.build.json',
-      outDir: 'dist/types',
-    }),
+    {
+      ...dts({
+        tsconfigPath: './tsconfig.build.json',
+        rollupTypes: true,
+        async afterBuild(emittedFiles) {
+          // Each module format needs its own declaration entry under NodeNext.
+          const [declarationPath] = emittedFiles.keys();
+          await copyFile(declarationPath, path.join(path.dirname(declarationPath), 'index.d.cts'));
+        },
+      }),
+      apply: (config, { command }) => command === 'build' && Boolean(config.build?.lib),
+    },
   ],
   build: {
     lib: {
       entry: path.resolve(__dirname, 'src/index.ts'),
-      name: 'StyledKit',
       formats: ['es', 'cjs'],
-      fileName: (format) => `styled-kit.${format}.js`,
+      fileName: (format) => format === 'es' ? 'styled-kit.es.js' : 'styled-kit.cjs',
     },
     rollupOptions: {
-      external: ['react', 'react-dom'],
-      output: {
-        globals: {
-          react: 'React',
-          'react-dom': 'ReactDOM',
-        },
-      },
+      external: /^(react|react-dom)(\/|$)/,
     },
     outDir: 'dist',
+    copyPublicDir: false,
     sourcemap: true,
   },
 });
